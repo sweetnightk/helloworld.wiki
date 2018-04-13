@@ -2,7 +2,8 @@ Welcome to the helloworld wiki!
 
 ## helloworld
 
-```
+```java:Helloworld.java
+
 public class Helloworld {
 
 	public static void main(String[] args) {
